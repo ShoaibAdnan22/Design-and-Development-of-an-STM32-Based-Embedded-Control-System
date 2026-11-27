@@ -64,7 +64,8 @@ ADC quantisation 0.08 C plus noise, gains Kp=4, Ki=0.15, Kd=10, dt=0.1 s):
 | Ambient drop 25 -> 20 C at t = 300 s | min 43.98 C, back within 1 C of setpoint in under 1 s |
 | Setpoint step 45 -> 55 C at t = 450 s | overshoot 0.58 C, steady-state error 0.05 C |
 
-![PID response](results/pid_response.png)
+<img width="1350" height="900" alt="pid_response" src="https://github.com/user-attachments/assets/71529f22-6852-4b71-92b9-6bb801e221cc" />
+
 
 > These are **simulation** results. Add your measured hardware log (UART CSV) and
 > screenshot here once you test on the board, for example `results/hardware_log.csv`.
