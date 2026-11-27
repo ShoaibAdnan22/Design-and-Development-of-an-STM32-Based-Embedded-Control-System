@@ -1,4 +1,4 @@
-# Design-Development-of-an-STM32-Based-Embedded-Control-System
+# Design & Development of an STM32 Based Embedded Control System
 
 Closed-loop **PID temperature controller** on an **STM32F103C8T6 (Blue Pill)**.
 An LM35 sensor is sampled by ADC + DMA, a PID controller runs at a fixed 10 Hz,
