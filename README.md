@@ -67,8 +67,7 @@ ADC quantisation 0.08 C plus noise, gains Kp=4, Ki=0.15, Kd=10, dt=0.1 s):
 <img width="1350" height="900" alt="pid_response" src="https://github.com/user-attachments/assets/71529f22-6852-4b71-92b9-6bb801e221cc" />
 
 
-> These are **simulation** results. Add your measured hardware log (UART CSV) and
-> screenshot here once you test on the board, for example `results/hardware_log.csv`.
+> These are **simulation** results. 
 
 ## Tech stack
 STM32F103C8T6, STM32 HAL, STM32CubeIDE/CubeMX, C, LM35, N-MOSFET PWM drive, UART.
